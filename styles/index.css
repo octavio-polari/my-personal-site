@@ -1,0 +1,205 @@
+* {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding: 0px;
+}
+
+body {
+    background-image: 'D:/Programação/HTML CSS/WebDev/Personal Site/src/background.png';
+    display: grid;
+    /* background-size: 200%; */
+    /* background-repeat: no-repeat; */
+    background: #02303b;
+    justify-items: center;
+    align-items: center;
+}
+
+h1 {
+    text-shadow: 0 0 10px red, 0 0 20px maroon, 0 0 30px red, 5px 5px 15px black;
+    color: white;
+    text-decoration: underline dashed #dc8955;
+    font-style: oblique;
+}
+
+h3 {
+    margin-bottom: 12px;
+}
+
+.content {
+    display: inline-flex;
+    gap: 30px;
+}
+
+.content-center {
+    width: 700px;
+    height: strict;
+    outline: auto;
+    outline-style: ridge;
+    border-radius: 5px;
+    background-color: #0000002b;
+    justify-items: center;
+}
+
+.desc {
+    color: white;
+}
+
+.content-left, .content-right {
+    position: sticky;
+    top: 0;
+    width: 200px;
+    height: 500px;
+    justify-items: center;
+}
+
+.left, .right {
+    width: 200px;
+    height: 25%;
+    outline: auto;
+    outline-style: ridge;
+    margin: 30px;
+    border-radius: 5px;
+    background-color: #0000002b;
+    align-items: center;
+    padding-left: 5px;
+}
+
+.jdm-title {
+    color: white;
+    font-style: italic;
+    text-decoration: underline;
+    text-shadow: 0 0 10px purple, 0 0 20px purple, 0 0 30px purple;
+}
+
+.link .jdm {
+    color: black;
+    text-decoration: none;
+}
+
+.link .jdm:hover {
+    color: white;
+    text-shadow: 0 0 10px rebeccapurple, 0 0 20px rebeccapurple, 0 0 30px rebeccapurple;
+}
+
+.music-title {
+    color: white;
+    font-style: italic;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-shadow: 0 0 10px #d70f0f, 0 0 20px #d70f0f, 0 0 30px #d70f0f;
+}
+
+.link .music {
+    color: black;
+    text-decoration: none;
+}
+
+.link .music:hover {
+    color: white;
+    text-shadow: 0 0 10px #d70f0f, 0 0 20px #d70f0f, 0 0 30px #d70f0f;
+}
+
+.random {
+    color: 0;
+    font-style: italic;
+    text-decoration: underline;
+    text-shadow: 0 0 10px white, 0 0 20px white, 0 0 30px white;
+}
+
+.onepiece {
+    background: -webkit-linear-gradient(180deg, red, blue);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 18px;
+}
+
+
+.countries {
+    background: -webkit-linear-gradient(360deg, #ecec2a, #29e829);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 18px;
+}
+
+.countries .tooltiptext {
+    -webkit-text-fill-color: white;
+    font-size: medium;
+}
+
+.pics {
+    background: -webkit-linear-gradient(45deg, #9e15e8 55%, #000000);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 18px;
+}
+
+.pics .tooltiptext {
+    -webkit-text-fill-color: white;
+    font-size: medium;
+}
+
+.cousine {
+    background: -webkit-linear-gradient(180deg, #452e12, #b35b0e);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 18px;
+}
+
+.arch-title {
+    color: white;
+    font-style: italic;
+    text-decoration: underline black;
+    text-decoration-thickness: 2px;
+    text-shadow: 0 0 10px #2ef43e, 0 0 20px #2ef43e, 0 0 30px #2ef43e;
+}
+
+.link .arch {
+    color: #000000;
+    text-decoration: none;
+}
+
+.link .arch:hover {
+    color: white;
+    text-shadow: 0 0 10px #2ef43e, 0 0 20px #2ef43e, 0 0 30px #2ef43e;
+}
+
+.tech-title {
+    color: white;
+    font-style: italic;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-shadow: 0 0 10px red, 0 0 20px red, 0 0 30px red;
+}
+
+.link .tech {
+    color: black;
+    text-decoration: none;
+}
+
+.link .tech:hover {
+    color: white;
+    text-shadow: 0 0 5px red , 0 0 20px red, 0 0 30px red;
+}
+
+.tooltiptext {
+  visibility: hidden;
+  width: 120px;
+  background-color: black;
+  color: #fff;
+  text-align: center;
+  border-radius: 6px;
+  padding: 5px 0;
+
+  /* Position the tooltip */
+  position: absolute;
+  z-index: 1;
+  display: inline;
+  margin-left: 10px;
+}
+
+.arch:hover .tooltiptext, .countries:hover .tooltiptext, .pics:hover .tooltiptext, .tech:hover .tooltiptext {
+    visibility: visible;
+}
